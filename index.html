@@ -1,0 +1,149 @@
+<html>
+<!-- this project was made for fudge.hackclub.com!-->
+<head>
+
+
+
+</head>
+
+
+<style>
+  #myButton {
+    position: absolute; 
+    left: 50px;
+    top: 50px;
+    cursor: grab;
+  }
+</style>
+</head>
+<body>
+
+<audio id="lotus" preload="none">
+  <source src="lotus.mp3" type="audio/mpeg">
+ </audio>
+
+
+
+<script>
+const btn = document.getElementById("myButton");
+
+let offsetX = 0;
+let offsetY = 0;
+let isDown = false;
+
+btn.addEventListener("mousedown", (e) => {
+  isDown = true;
+  offsetX = e.clientX - btn.offsetLeft;
+  offsetY = e.clientY - btn.offsetTop;
+  btn.style.cursor = "grabbing";
+});
+
+document.addEventListener("mousemove", (e) => {
+  if (!isDown) return;
+  btn.style.left = (e.clientX - offsetX) + "px";
+  btn.style.top = (e.clientY - offsetY) + "px";
+});
+
+document.addEventListener("mouseup", () => {
+  isDown = false;
+  btn.style.cursor = "grab";
+});
+
+function playMusic() {
+    const audio = document.getElementById("lotus.mp3");
+    audio.play();
+  }
+
+</script>
+
+</body>
+<body style="align-items: center";>
+    <!-- CRAP I FORGOT HOW TO CENTER ITEMS NOOOOO :( -->
+    <center>
+    
+<margain  behavior="sroll" direction="center" marquee scrollamount="6" onmouseout="start()" onmouseover="stop()" width="1000" height="31">
+<img src="https://64.media.tumblr.com/fc3ace941f4dd4138c2349ba0c8136d7/4db114b88429d9c8-0f/s100x200/72607fb5b99175ff958231f4b9cf0bda95b7f017.gifv" />
+<img src="https://64.media.tumblr.com/69ef818f36f292537dccb62d78e548d1/4db114b88429d9c8-be/s100x200/2832608a54aab6c8ff74737de97195327e8c8ebb.gifv" />
+<img src="http://www.mabsland.com/Pandas/Censor_PGc.gif" />
+<img src="https://cyber.dabamos.de/88x31/1080p.gif" />
+<img src="https://cyber.dabamos.de/88x31/gmail.gif" />
+<img src="https://cyber.dabamos.de/88x31/mslive.gif" />
+<img src="https://cyber.dabamos.de/88x31/msplatform.gif" />
+<img src="https://cyber.dabamos.de/88x31/ms.gif" />
+<img src="https://cyber.dabamos.de/88x31/neocitiesblue.gif" />
+<img src="https://cyber.dabamos.de/88x31/of_banner_88x31.gif" />
+<img src="https://cyber.dabamos.de/88x31/peace.gif" />
+<img src="https://cyber.dabamos.de/88x31/sears.gif" />
+<img src="https://cyber.dabamos.de/88x31/vscbutton.gif" />
+</margain>
+</center>
+
+
+<center>
+     <aside style="padding-top:10px; width:1000; height:1000; background-color:white; align-items: center;">
+<div class="float">
+    <h1>nina's frutiger world</h1>
+
+
+<br>
+<br>
+  <a href="infomation.html"> <P>what is it?</P> </a> 
+  <a href="resources.html"> <p>frutiger resources</p></a>
+  <a href="about.html"> <p>about me</p></a>
+</div>
+<br>
+<br>
+<br>
+
+<div class="footer">
+<p> made with lots of <span class="heart">♡</span> by <a href="https://ninasresources.neocities.org/">ninabina</a>
+    <br>
+
+    leave a pleasant comment on my <a href="https://ninasresources.neocities.org/guestbook.html">guestbook</a>, will you?
+
+<!-- possibly make a blog journal about this game on ur neocities once your done and (maybe) how its on steam!!! 
+ oh oh possibly make little ads for it like how dimden did as well!!!-->
+
+</p>
+</div>
+
+</aside>
+</center>
+</body>
+<!-- style css belowww :3-->
+<style>
+
+.float {
+font-size:2em;
+color: #7cb5eb;
+animation-name: floating;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+animation-timing-function: ease-in-out;
+float: center;
+
+@keyframes floating {
+0% { transform: translate(0, 0px); }
+50% { transform: translate(0, 15px); }
+100% { transform: translate(0, -0px); }
+}
+
+
+}
+
+.footer {
+align-items: center;
+font-size:1em;
+color: #7cb5eb;;
+
+}
+body {
+   background-image: url(images/water.gif);
+align-items:center;
+} 
+
+
+
+</style>
+<style type="text/css">* {cursor: url(https://cur.cursors-4u.net/cursors/cur-10/cur970.cur), auto !important;}</style><a href="https://www.cursors-4u.com/cursor/2011/12/29/metal-pointer.html" target="_blank" title="Metal Pointer"><img src="https://cur.cursors-4u.net/cursor.png" border="0" alt="Metal Pointer" style="position:absolute; top: 0px; right: 0px;" /></a>
+</html>
